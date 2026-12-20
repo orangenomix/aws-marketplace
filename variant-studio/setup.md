@@ -9,7 +9,9 @@ Now in the following screen, you need to setup a couple of things,
 4. AdminEmail: the first administrator's email. The invitation to sign in to the UI is sent there.
 ![Feeding parameters to the stack.](./imgs/2.admin-email.png)
 
-
+Now to access the UI, just go to the main `VariantStudio` stack, and check it's output, there are a number of things shown, go to the `WebUrl` and click it.
 ![Launching the UI.](./imgs/3.stack-output.png)
 
+A temporal code will arrive to the admin email's inbox you provided before, use that email together with the code to log into the UI, you will be requested to change your password.
+![Log into the UI.](./imgs/4.log-into-ui.png)
 
