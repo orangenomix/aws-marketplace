@@ -3,9 +3,13 @@ Once you have subscribed to the AWS Marketplace listing, just press `Launch`, an
 ![Launching with Cloudformation script.](./imgs/1.launch.png)
 
 Now in the following screen, you need to setup a couple of things,
-* AdminEmail: here's where the temporary password will arrive for logging into the platform for the first time.
-* BucketName: the bucket in which your input data will live.
-* VPC: 
-![Launching with Cloudformation script.](./imgs/2.admin-email.png)
+1. BucketName: the existing S3 bucket with your input data, where results are also written.
+2. VpcId: the network where you want the platform to run on.
+3. SubnetIds: one or more subnets in that same VPC. They need outbound internet access (or equivalent VPC endpoints), because the machines download the container images and reach S3. Picking several gives AWS more places to find capacity, which helps with Spot.
+4. AdminEmail: the first administrator's email. The invitation to sign in to the UI is sent there.
+![Feeding parameters to the stack.](./imgs/2.admin-email.png)
+
+
+![Launching the UI.](./imgs/3.stack-output.png)
 
 
